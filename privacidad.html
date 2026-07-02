@@ -4,6 +4,15 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Política de Privacidad — Reynald Servicios Eléctricos</title>
+  <meta name="description" content="Política de privacidad de Reynald Servicios Eléctricos: qué datos recopilamos, cómo los usamos y protegemos, y tus derechos conforme a la Ley 19.628 de Chile.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://electricistaselite.github.io/privacidad.html">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Política de Privacidad — Reynald Servicios Eléctricos">
+  <meta property="og:description" content="Qué datos recopilamos, cómo los usamos y protegemos, y tus derechos conforme a la Ley 19.628 de Chile.">
+  <meta property="og:url" content="https://electricistaselite.github.io/privacidad.html">
+  <meta property="og:locale" content="es_CL">
+  <meta name="theme-color" content="#1a1a2e">
   <style>
     * { box-sizing: border-box; margin: 0; padding: 0; }
     body {
@@ -11,6 +20,25 @@
       background: #f5f5f5;
       color: #1a1a1a;
       line-height: 1.7;
+    }
+    a { color: #3949ab; }
+    a:focus-visible, .skip-link:focus {
+      outline: 3px solid #3949ab;
+      outline-offset: 2px;
+    }
+    .skip-link {
+      position: absolute;
+      left: -999px;
+      top: auto;
+      background: #fff;
+      color: #1a1a2e;
+      padding: 0.6rem 1rem;
+      border-radius: 4px;
+      z-index: 10;
+    }
+    .skip-link:focus {
+      left: 1rem;
+      top: 1rem;
     }
     header {
       background: #1a1a2e;
@@ -28,6 +56,29 @@
       padding: 2.5rem 2rem;
       box-shadow: 0 2px 12px rgba(0,0,0,0.07);
     }
+    nav.toc {
+      background: #f8f8fb;
+      border: 1px solid #e8e8f0;
+      border-radius: 6px;
+      padding: 1rem 1.2rem;
+      margin: 1.2rem 0 2rem;
+    }
+    nav.toc h2 {
+      font-size: 0.85rem;
+      text-transform: uppercase;
+      letter-spacing: 0.03em;
+      color: #555;
+      border: none;
+      margin: 0 0 0.6rem;
+      padding: 0;
+    }
+    nav.toc ol {
+      margin: 0;
+      padding-left: 1.2rem;
+    }
+    nav.toc li { font-size: 0.92rem; margin-bottom: 0.3rem; }
+    nav.toc a { text-decoration: none; }
+    nav.toc a:hover { text-decoration: underline; }
     h2 {
       font-size: 1.05rem;
       font-weight: 700;
@@ -35,8 +86,9 @@
       margin: 2rem 0 0.6rem;
       padding-bottom: 0.3rem;
       border-bottom: 2px solid #e8e8f0;
+      scroll-margin-top: 1rem;
     }
-    h2:first-child { margin-top: 0; }
+    section:first-of-type h2 { margin-top: 0; }
     p  { margin-bottom: 0.8rem; font-size: 0.97rem; }
     ul { margin: 0.5rem 0 0.8rem 1.4rem; }
     li { margin-bottom: 0.35rem; font-size: 0.97rem; }
@@ -50,6 +102,12 @@
       border-radius: 20px;
       margin-bottom: 1.2rem;
     }
+    .back-to-top {
+      display: inline-block;
+      margin-top: 2rem;
+      font-size: 0.85rem;
+      text-decoration: none;
+    }
     footer {
       text-align: center;
       padding: 1.5rem;
@@ -59,83 +117,123 @@
     @media (max-width: 600px) {
       main { margin: 1rem; padding: 1.5rem 1rem; }
     }
+    @media print {
+      body { background: #fff; }
+      header { background: #fff; color: #1a1a2e; }
+      nav.toc, .back-to-top, .skip-link { display: none; }
+      main { box-shadow: none; margin: 0; max-width: none; }
+    }
   </style>
 </head>
 <body>
+
+<a class="skip-link" href="#contenido">Saltar al contenido</a>
 
 <header>
   <h1>⚡ Reynald Servicios Eléctricos</h1>
   <p>Región del Maule, Chile</p>
 </header>
 
-<main>
+<main id="contenido">
   <span class="badge">Política de Privacidad</span>
 
-  <h2>1. Información que recopilamos</h2>
-  <p>Reynald Servicios recopila la siguiente información cuando utilizas la aplicación:</p>
-  <ul>
-    <li>Nombre y datos de contacto (nombre, teléfono, dirección)</li>
-    <li>Fotos y videos capturados durante las faenas eléctricas</li>
-    <li>Grabaciones de voz para notas de trabajo</li>
-    <li>Ubicación geográfica de los trabajos realizados</li>
-    <li>Historial de solicitudes y presupuestos</li>
-  </ul>
+  <nav class="toc" aria-label="Índice de contenidos">
+    <h2>Contenido</h2>
+    <ol>
+      <li><a href="#recopilacion">Información que recopilamos</a></li>
+      <li><a href="#uso">Uso de la información</a></li>
+      <li><a href="#almacenamiento">Almacenamiento de datos</a></li>
+      <li><a href="#permisos">Permisos de la aplicación</a></li>
+      <li><a href="#retencion">Retención de datos</a></li>
+      <li><a href="#derechos">Tus derechos</a></li>
+      <li><a href="#cambios">Cambios a esta política</a></li>
+      <li><a href="#contacto">Contacto</a></li>
+    </ol>
+  </nav>
 
-  <h2>2. Uso de la información</h2>
-  <p>Los datos recopilados se utilizan exclusivamente para:</p>
-  <ul>
-    <li>Gestionar y coordinar los servicios eléctricos solicitados</li>
-    <li>Elaborar presupuestos y registros de trabajo</li>
-    <li>Comunicarnos contigo sobre el estado de tu servicio</li>
-    <li>Mejorar la calidad de nuestros servicios</li>
-  </ul>
+  <section id="recopilacion">
+    <h2>1. Información que recopilamos</h2>
+    <p>Reynald Servicios recopila la siguiente información cuando utilizas la aplicación:</p>
+    <ul>
+      <li>Nombre y datos de contacto (nombre, teléfono, dirección)</li>
+      <li>Fotos y videos capturados durante las faenas eléctricas</li>
+      <li>Grabaciones de voz para notas de trabajo</li>
+      <li>Ubicación geográfica de los trabajos realizados</li>
+      <li>Historial de solicitudes y presupuestos</li>
+    </ul>
+  </section>
 
-  <h2>3. Almacenamiento de datos</h2>
-  <p>
-    Toda la información se almacena de forma segura en servidores propios ubicados en Chile.
-    No compartimos tus datos con terceros, excepto cuando sea requerido por la legislación chilena vigente.
-  </p>
+  <section id="uso">
+    <h2>2. Uso de la información</h2>
+    <p>Los datos recopilados se utilizan exclusivamente para:</p>
+    <ul>
+      <li>Gestionar y coordinar los servicios eléctricos solicitados</li>
+      <li>Elaborar presupuestos y registros de trabajo</li>
+      <li>Comunicarnos contigo sobre el estado de tu servicio</li>
+      <li>Mejorar la calidad de nuestros servicios</li>
+    </ul>
+  </section>
 
-  <h2>4. Permisos de la aplicación</h2>
-  <p>La aplicación solicita los siguientes permisos del dispositivo:</p>
-  <ul>
-    <li><strong>Cámara:</strong> para fotografiar instalaciones eléctricas y documentar faenas antes y después de cada intervención.</li>
-    <li><strong>Micrófono:</strong> para grabar notas de voz breves que los técnicos adjuntan a los reportes de trabajo.</li>
-    <li><strong>Almacenamiento:</strong> para guardar y adjuntar archivos e imágenes a los reportes de faena.</li>
-    <li><strong>Ubicación:</strong> para registrar la dirección GPS exacta de cada trabajo, facilitando la coordinación logística.</li>
-  </ul>
+  <section id="almacenamiento">
+    <h2>3. Almacenamiento de datos</h2>
+    <p>
+      Toda la información se almacena de forma segura en servidores propios ubicados en Chile.
+      No compartimos tus datos con terceros, excepto cuando sea requerido por la legislación chilena vigente.
+    </p>
+  </section>
 
-  <h2>5. Retención de datos</h2>
-  <p>
-    Los datos de clientes se conservan mientras exista una relación comercial activa.
-    Puedes solicitar la eliminación de tus datos en cualquier momento escribiéndonos al correo indicado más abajo.
-  </p>
+  <section id="permisos">
+    <h2>4. Permisos de la aplicación</h2>
+    <p>La aplicación solicita los siguientes permisos del dispositivo:</p>
+    <ul>
+      <li><strong>Cámara:</strong> para fotografiar instalaciones eléctricas y documentar faenas antes y después de cada intervención.</li>
+      <li><strong>Micrófono:</strong> para grabar notas de voz breves que los técnicos adjuntan a los reportes de trabajo.</li>
+      <li><strong>Almacenamiento:</strong> para guardar y adjuntar archivos e imágenes a los reportes de faena.</li>
+      <li><strong>Ubicación:</strong> para registrar la dirección GPS exacta de cada trabajo, facilitando la coordinación logística.</li>
+    </ul>
+  </section>
 
-  <h2>6. Tus derechos</h2>
-  <p>
-    Conforme a la <strong>Ley 19.628 de Protección de la Vida Privada</strong> de Chile, tienes derecho a acceder,
-    rectificar, cancelar u oponerte al tratamiento de tus datos personales. Para ejercer estos derechos,
-    contáctanos por cualquiera de los canales disponibles.
-  </p>
+  <section id="retencion">
+    <h2>5. Retención de datos</h2>
+    <p>
+      Los datos de clientes se conservan mientras exista una relación comercial activa.
+      Puedes solicitar la eliminación de tus datos en cualquier momento escribiéndonos al correo indicado más abajo.
+    </p>
+  </section>
 
-  <h2>7. Cambios a esta política</h2>
-  <p>
-    Nos reservamos el derecho de actualizar esta política en cualquier momento.
-    Te notificaremos mediante la aplicación cuando ocurran cambios significativos.
-    La fecha de la última actualización siempre aparece al pie de esta página.
-  </p>
+  <section id="derechos">
+    <h2>6. Tus derechos</h2>
+    <p>
+      Conforme a la <strong>Ley 19.628 de Protección de la Vida Privada</strong> de Chile, tienes derecho a acceder,
+      rectificar, cancelar u oponerte al tratamiento de tus datos personales. Para ejercer estos derechos,
+      contáctanos por cualquiera de los canales disponibles.
+    </p>
+  </section>
 
-  <h2>8. Contacto</h2>
-  <p>
-    <strong>Reynald Servicios Eléctricos</strong><br>
-    Región del Maule, Chile<br>
-    Email: contacto@reynaldservicios.cl<br>
-    WhatsApp: disponible a través de la aplicación
-  </p>
+  <section id="cambios">
+    <h2>7. Cambios a esta política</h2>
+    <p>
+      Nos reservamos el derecho de actualizar esta política en cualquier momento.
+      Te notificaremos mediante la aplicación cuando ocurran cambios significativos.
+      La fecha de la última actualización siempre aparece al pie de esta página.
+    </p>
+  </section>
+
+  <section id="contacto">
+    <h2>8. Contacto</h2>
+    <p>
+      <strong>Reynald Servicios Eléctricos</strong><br>
+      Región del Maule, Chile<br>
+      Email: <a href="mailto:multiverconexion@gmail.com">multiverconexion@gmail.com</a><br>
+      WhatsApp: disponible a través de la aplicación
+    </p>
+  </section>
 
   <p style="margin-top:2rem; font-size:0.85rem; color:#666;">
     Al instalar y usar la aplicación <em>Reynald Servicios</em>, aceptas los términos de esta política de privacidad.
   </p>
+
+  <a class="back-to-top" href="#contenido">↑ Volver arriba</a>
 </main>
 
 <footer>
