@@ -21,14 +21,16 @@ Antes de que el usuario apruebe una visita, el bot debe verificar la identidad d
 - Número de teléfono
 - Dirección — idealmente con link de Google Maps o coordenadas GPS
 
-Para comprobar que el cliente tiene acceso al correo, enviar a esa dirección un código de un solo uso, sin incluir datos de la visita. El cliente debe introducirlo en la conversación de origen. Vincular el código al contacto y a la dirección indicada. Invalidarlo al usarlo, al cambiar el correo o al emitir otro código. Aplicar un plazo de caducidad y un límite de intentos y reenvíos.
+Para comprobar que el cliente tiene acceso al correo, enviar a esa dirección un código de un solo uso, sin incluir datos de la visita. El cliente debe introducirlo en la conversación de origen. Vincular el código al contacto y a la dirección indicada. Invalidarlo al usarlo, al cambiar el correo o al emitir otro código. El código caduca a los **10 minutos** de su emisión o tras **3 intentos fallidos**, lo que ocurra primero.
+
+Permitir un envío inicial y hasta **2 reenvíos por contacto en cualquier período de 30 minutos**. Cada reenvío genera un código nuevo. Cambiar de correo no reinicia el límite. Si se agotan los envíos y ya no hay un código válido, indicar cuándo se podrá solicitar otro y ofrecer atención del titular.
 
 Solo se puede crear la cita cuando se hayan confirmado los datos, validado el código y obtenido la aprobación explícita del cliente. Si la verificación falla, permitir corregir el correo o derivar la atención al titular sin enviar invitaciones ni archivos.
 
 ## 3. Creación del evento en Google Calendar
 
 - Las citas se agendan como evento de Google Calendar con **invitados**.
-- Invitar únicamente a la dirección verificada del cliente. Si cambia, repetir la verificación antes de enviar nada a la nueva dirección.
+- Invitar al cliente solo mediante su correo verificado. Si cambia, repetir la verificación antes de enviar invitaciones o archivos a la nueva dirección. El único invitado adicional permitido es el técnico autorizado que haya quedado asignado a la visita según la sección 4.
 - Se debe completar la **descripción** del evento con el detalle de la solicitud.
 - Adjuntar todos los archivos de la visita que cada invitado esté autorizado a consultar. Si un archivo no puede compartirse con todos, mantenerlo fuera del evento y dar acceso individual solo a las personas autorizadas. No compartir la carpeta completa del contacto.
 
